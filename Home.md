@@ -2,7 +2,7 @@ SandSim is aimed at visualizing the movement of sand particles.
 This is a Unity 2017.1.1f1 project
 
 ### Overview
-SandSim works through interactions between a custom particle system, and the built in [Unity Terrain system](https://docs.unity3d.com/ScriptReference/Terrain.html). Particles enter and leave the terrain based on its heightmap.
+SandSim works through interactions between a custom particle system, and the built in [Unity Terrain system](https://docs.unity3d.com/ScriptReference/Terrain.html). Particles enter and leave the terrain based on its heightmap. See [[Sand Particle and Dune physics]] for the science behind what this intends to visualize.
 
 ***
 
