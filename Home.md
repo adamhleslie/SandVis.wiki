@@ -16,3 +16,5 @@ SandSim works through interactions between a custom particle system, and the bui
 * Controls - movement, time, particle settings
 * Particle System on GPU
 * Better Visualization 
+* Physical User Interaction
+* VR Support
