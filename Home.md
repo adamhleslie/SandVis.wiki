@@ -2,12 +2,12 @@ SandSim is aimed at visualizing the movement of sand particles.
 This is a Unity 2017.1.1f1 project
 
 **Implemented Features**
-* Particle system
-* Terrain collision
-* Particle absorption
+* Particle System
+* Terrain Collision
+* Particle Absorption
 
 **Planned Features**
-* Wind / Particle withdrawal
+* Wind / Particle Withdrawal
 * Controls - movement, time, particle settings
-* Particle system on GPU
-* Better visualization 
+* Particle System on GPU
+* Better Visualization 
