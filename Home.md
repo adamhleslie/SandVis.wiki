@@ -1,4 +1,4 @@
-SandSim is aimed at visualizing the movement of sand particles. 
+SandSim is aimed at visualizing the movement of sand particles, and the resulting interaction between sand and sand dune. 
 This is a Unity 2017.1.1f1 project
 
 ### Overview
