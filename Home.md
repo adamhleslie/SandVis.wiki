@@ -13,6 +13,7 @@ SandSim works through interactions between a custom particle system, and the bui
 
 **Planned Features**
 * [[Wind]] (Particle movement and withdrawal)
+* Dune roll-off physics at critical angle
 * Controls - movement, time, particle settings
 * Particle System on GPU
 * Better Visualization 
