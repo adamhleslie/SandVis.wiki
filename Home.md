@@ -8,7 +8,7 @@ SandSim works through interactions between a custom particle system, and the bui
 
 **Implemented Features**
 * [[Particle System]]
-* [[Terrain Collision]]
+* [[Particle vs Terrain Collision]]
 * [[Particle Absorption]]
 
 **Planned Features**
