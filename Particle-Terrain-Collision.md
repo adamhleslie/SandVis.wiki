@@ -2,7 +2,7 @@ Terrain Collision between the [[Particle System]] and the built in [Unity Terrai
 
 ## Goals and Solutions
 * Correct interaction -> "A priori" detection with [Unity Terrain Collider](https://docs.unity3d.com/ScriptReference/TerrainCollider.html) raycasting
-* Reduce collision testing -> Check when particle below height
+* Reduce collision testing -> Check when particle below heightmap
 
 ## Development Process and Challenges
 
