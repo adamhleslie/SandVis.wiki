@@ -12,7 +12,7 @@ SandSim works through interactions between a custom particle system, and the bui
 * [[Particle Absorption]]
 
 **Planned Features**
-* [[Wind / Particle Withdrawal]]
+* [[Wind]] (Particle movement and withdrawal)
 * Controls - movement, time, particle settings
 * Particle System on GPU
 * Better Visualization 
