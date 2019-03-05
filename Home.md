@@ -11,7 +11,7 @@ SandSim works through interactions between a custom particle system, and the bui
 * [[Particle vs Terrain Collision]]
 * [[Particle Absorption]]
 
-**DesiredFeatures**
+**Desired Features**
 * [[Wind]] (Particle movement and withdrawal)
 * Dune roll-off physics at critical angle
 * Controls - movement, time, particle settings
